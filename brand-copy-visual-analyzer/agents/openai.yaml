@@ -1,0 +1,13 @@
+interface:
+  display_name: Brand Copy Visual Analyzer
+  short_description: Analyze brand copy and visual style to reveal personality, price
+    perception, and user relationship.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
