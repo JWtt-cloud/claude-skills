@@ -8,7 +8,7 @@ A collection of custom skills for [Claude Code](https://docs.anthropic.com/en/do
 
 > Analyze a brand's copywriting style and visual system to identify the brand personality, price perception, and user relationship it constructs.
 
-**Use when:** You want to 拆解 / analyze / benchmark a brand's tone of voice, slogans, website copy, social captions, campaign language, color, typography, layout, imagery, packaging, or overall visual system.
+**Use when:** You want to deconstruct, analyze, or benchmark a brand's tone of voice, slogans, website copy, social captions, campaign language, color, typography, layout, imagery, packaging, or overall visual system.
 
 **What it produces:** Evidence-based strategic reports explaining how language and visuals create trust, desire, identity, conversion pressure, premium cues, intimacy, authority, or community belonging.
 
@@ -36,24 +36,24 @@ brand-copy-visual-analyzer/
 
 > Deep-dive a single brand's marketing strategy — positioning, audience, product logic, channels, content, campaigns, growth model, and reusable lessons.
 
-**Use when:** You want to 拆解 / 分析 / benchmark / research a brand across any industry. Supports international and Chinese brands, covering websites, social platforms (Instagram, TikTok, YouTube, X, 小红书, 抖音, 微博, etc.), ecommerce, and user-provided materials.
+**Use when:** You want to deconstruct, analyze, benchmark, or research a brand across any industry. Supports both international and Chinese brands, covering websites, social platforms (Instagram, TikTok, YouTube, X, Xiaohongshu, Douyin, Weibo, etc.), ecommerce, and user-provided materials.
 
 **What it produces:** A 13-section strategic report with visual evidence, competitor references, and actionable takeaways for design, branding, and marketing teams.
 
 **Report structure:**
-1. 一句话判断
-2. 品牌基本盘
-3. 品牌定位
-4. 目标人群
-5. 产品与价格策略
-6. 视觉与内容表达
-7. 渠道与触点
-8. 营销动作拆解
-9. 增长模式
-10. 竞品参照
-11. 品牌优势与风险
-12. 对设计 / 品牌 / 营销的启发
-13. 可复用方法论
+1. One-Line Verdict
+2. Brand Overview
+3. Brand Positioning
+4. Target Audience
+5. Product & Pricing Strategy
+6. Visual & Content Expression
+7. Channels & Touchpoints
+8. Campaign Breakdown
+9. Growth Model
+10. Competitor Reference
+11. Strengths & Risks
+12. Takeaways for Design / Branding / Marketing
+13. Reusable Methodology
 
 ```
 brand-marketing-analyzer/
